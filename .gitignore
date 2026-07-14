@@ -1,0 +1,23 @@
+# === .NET / Visual Studio ===
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+appsettings.Development.json
+
+# === Node / React FE ===
+habitsocial-web/node_modules/
+habitsocial-web/dist/
+habitsocial-web/.env
+habitsocial-web/.env.local
+habitsocial-web/.env.development.local
+habitsocial-web/.env.test.local
+habitsocial-web/.env.production.local
+.DS_Store
+
+# === IDEs ===
+.vscode/
+.idea/
